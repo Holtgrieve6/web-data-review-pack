@@ -1,0 +1,13 @@
+{
+  "origin": "original-fictional-fixtures",
+  "pages": [
+    {
+      "url": "https://guides.example.test/web-data-review-pack",
+      "html": "records.html",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    }
+  ]
+}

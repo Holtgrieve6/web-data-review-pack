@@ -1,0 +1,10 @@
+{
+  "name": "web-data-review-pack",
+  "description": "Build an offline record-review app with deterministic quotas, revision-bound annotation exports and validation for stale, unknown or duplicate decisions.",
+  "language": "English",
+  "topics": [
+    "python",
+    "web-scraping",
+    "nstdata"
+  ]
+}

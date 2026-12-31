@@ -1,0 +1,16 @@
+{
+  "title": "Build an Offline Human-Review App for Scraped Records",
+  "meta_title": "Build an Offline Human-Review App for Scraped Records",
+  "description": "Build an offline record-review app with deterministic quotas, revision-bound annotation exports and validation for stale, unknown or duplicate decisions.",
+  "slug": "web-data-review-pack",
+  "date": "2026-12-31",
+  "status": "draft",
+  "author": "repository-owner",
+  "keywords": [
+    "web data review pack",
+    "python",
+    "web data",
+    "nstdata"
+  ],
+  "canonical_url": "https://github.com/Arritola92/web-data-review-pack"
+}

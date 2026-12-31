@@ -1,0 +1,38 @@
+{
+  "revision": "7e591c04e3e344aaf01ef6071575e5a36e78f42c54bf66b2369fa28d58b06002",
+  "records": [
+    {
+      "id": "delta",
+      "stratum": "catalog",
+      "text": "Original catalog row",
+      "source_url": "https://guides.example.test/web-data-review-pack",
+      "source_html_sha256": "db3a2197e6257f50c0184522ebe257458c908e86bbe0073714196ff6d07b8228"
+    },
+    {
+      "id": "alpha",
+      "stratum": "docs",
+      "text": "Original clear record <one>",
+      "source_url": "https://guides.example.test/web-data-review-pack",
+      "source_html_sha256": "db3a2197e6257f50c0184522ebe257458c908e86bbe0073714196ff6d07b8228"
+    },
+    {
+      "id": "bravo",
+      "stratum": "docs",
+      "text": "Original ambiguous record & context",
+      "source_url": "https://guides.example.test/web-data-review-pack",
+      "source_html_sha256": "db3a2197e6257f50c0184522ebe257458c908e86bbe0073714196ff6d07b8228"
+    }
+  ],
+  "coverage": [
+    {
+      "stratum": "catalog",
+      "population": 2,
+      "selected": 1
+    },
+    {
+      "stratum": "docs",
+      "population": 3,
+      "selected": 2
+    }
+  ]
+}
